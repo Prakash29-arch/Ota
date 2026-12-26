@@ -1,15 +1,15 @@
 {
   "response": [
     {
-      "filename": "EvolutionX-17.0-20261222-a13-12.5-Unofficial.zip",
-      "download": "https://store-eu-par-20.gofile.io/download/web/8b4981fa-f44e-4ecc-a5e8-d13ac37b5a92/EvolutionX-17.0-20261222-a13-12.5-Unofficial.zip",
-      "timestamp": 1797966785,
-      "sha256": "4a288085c202122db405e0410e9a1ca094ce5a628d072994c467c1c11fa6e9db",
-      "size": 3371933568,
-      "version": "12.5",
+      "filename": "EvolutionX-17.0-20261226-a13-12.6-Unofficial.zip",
+      "download": "https://store-na-phx-3.gofile.io/download/web/3f75a39a-e992-4d71-92fe-8b6fd50ccf2a/EvolutionX-17.0-20261226-a13-12.6-Unofficial.zip",
+      "timestamp": 1798257552,
+      "sha256": "354540b63c0d84f038b04e9fd17d86c7a02bd757f244300dc18b7f226dc3858a",
+      "size": 3501445889,
+      "version": "12.6",
       "buildtype": "user",
       "os_sdk_level": 37,
-      "os_patch_level": "2026-12-01",
+      "os_patch_level": "2026-12-05",
       "maintainer": "Firezine"
     }
   ]
